@@ -12,6 +12,8 @@ Application Windows, et version web sans installation.
 · [Guide d'installation](https://github.com/ecilalice75/secret-downloader-releases)
 · [Version web](https://secret.fileswap.app/)
 
+![Secret Downloader — la page de sauvegarde MYM.fans et le lien vers l'application Windows](apercu-web.png)
+
 *(English version below.)*
 
 ---
